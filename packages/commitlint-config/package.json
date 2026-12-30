@@ -1,0 +1,11 @@
+{
+  "name": "@manga/commitlint-config",
+  "version": "0.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": "./index.mjs",
+  "dependencies": {
+    "@commitlint/config-conventional": "^19.8.1"
+  }
+}

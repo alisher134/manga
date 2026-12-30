@@ -1,0 +1,34 @@
+{
+  "name": "@manga/admin",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -b",
+    "lint": "oxlint .",
+    "format": "oxfmt --config node_modules/@manga/oxfmt-config/.oxfmtrc.json --write .",
+    "format:check": "oxfmt --config node_modules/@manga/oxfmt-config/.oxfmtrc.json --check .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@manga/ui": "workspace:*",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@manga/oxfmt-config": "workspace:*",
+    "@manga/oxlint-config": "workspace:*",
+    "@manga/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "oxfmt": "catalog:",
+    "oxlint": "catalog:",
+    "sass": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:"
+  }
+}

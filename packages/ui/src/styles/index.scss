@@ -1,0 +1,16 @@
+@use "variables";
+@use "mixins";
+
+// Storybook / optional global baseline when importing @manga/ui/styles
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: variables.$font-family-sans;
+  color: variables.$color-ink;
+  background: variables.$color-surface;
+}

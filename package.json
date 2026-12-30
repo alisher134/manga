@@ -1,0 +1,33 @@
+{
+  "name": "manga",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "typecheck": "turbo typecheck",
+    "lint": "turbo lint",
+    "lint:js": "oxlint apps packages/ui -c packages/oxlint-config/frontend.json",
+    "format": "oxfmt --config packages/oxfmt-config/.oxfmtrc.json --write apps packages",
+    "format:check": "turbo format:check",
+    "check": "turbo typecheck lint format:check build",
+    "commitlint": "commitlint",
+    "prepare": "lefthook install",
+    "dev:reader": "turbo dev --filter=@manga/reader",
+    "dev:creator": "turbo dev --filter=@manga/creator-studio",
+    "dev:admin": "turbo dev --filter=@manga/admin",
+    "dev:storybook": "turbo dev --filter=@manga/ui",
+    "build-storybook": "turbo build-storybook --filter=@manga/ui"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.8.1",
+    "@manga/commitlint-config": "workspace:*",
+    "lefthook": "^2.3.3",
+    "oxfmt": "catalog:",
+    "oxlint": "catalog:",
+    "turbo": "^2.5.4"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.15.9"
+}

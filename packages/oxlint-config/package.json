@@ -1,0 +1,11 @@
+{
+  "name": "@manga/oxlint-config",
+  "version": "0.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "files": [
+    "*.json",
+    "react.json",
+    "frontend.json"
+  ]
+}

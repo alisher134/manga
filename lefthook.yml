@@ -1,0 +1,27 @@
+min_version: 1.6.0
+
+pre-commit:
+  parallel: true
+  commands:
+    oxfmt:
+      glob:
+        - "apps/**/*.{js,mjs,cjs,ts,tsx,jsx,json,css,scss,md,yml,yaml}"
+        - "packages/**/*.{js,mjs,cjs,ts,tsx,jsx,json,css,scss,md,yml,yaml}"
+      exclude: "pnpm-lock.yaml"
+      run: pnpm oxfmt --config packages/oxfmt-config/.oxfmtrc.json --no-error-on-unmatched-pattern --write {staged_files}
+      stage_fixed: true
+    oxlint:
+      glob:
+        - "apps/**/*.{js,mjs,cjs,ts,tsx,jsx}"
+        - "packages/**/*.{js,mjs,cjs,ts,tsx,jsx}"
+      run: pnpm oxlint --config packages/oxlint-config/frontend.json {staged_files}
+
+commit-msg:
+  commands:
+    commitlint:
+      run: pnpm exec commitlint --edit {1}
+
+pre-push:
+  commands:
+    check:
+      run: pnpm check

@@ -1,0 +1,44 @@
+@use "../../../../packages/ui/src/styles/variables" as *;
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-lg;
+  background: $color-surface;
+}
+
+.content {
+  max-width: 32rem;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $color-ink-muted;
+}
+
+.title {
+  margin: 0.75rem 0 0;
+  font-size: 2.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: $color-ink;
+}
+
+.lead {
+  margin: 1rem 0 0;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: $color-ink-muted;
+}
+
+.actions {
+  margin-top: 2rem;
+}

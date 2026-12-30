@@ -1,0 +1,17 @@
+{
+  "$schema": "../../node_modules/oxfmt/configuration_schema.json",
+  "endOfLine": "lf",
+  "singleQuote": false,
+  "semi": true,
+  "trailingComma": "all",
+  "ignorePatterns": [
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/.next/**",
+    "**/out/**",
+    "**/storybook-static/**",
+    "**/.turbo/**",
+    "**/pnpm-lock.yaml",
+    "**/.storybook/storybook.lock"
+  ]
+}

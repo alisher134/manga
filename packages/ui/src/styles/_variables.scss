@@ -1,0 +1,19 @@
+// Design tokens (shared across components and apps via @manga/ui/styles)
+
+$font-family-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+$color-ink: #18181b;
+$color-ink-muted: #52525b;
+$color-surface: #fafafa;
+$color-surface-elevated: #ffffff;
+$color-accent: #dc2626;
+$color-accent-hover: #b91c1c;
+$color-border: #e4e4e7;
+
+$radius-sm: 6px;
+$radius-md: 10px;
+
+$spacing-xs: 0.25rem;
+$spacing-sm: 0.5rem;
+$spacing-md: 1rem;
+$spacing-lg: 1.5rem;

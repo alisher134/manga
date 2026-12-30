@@ -1,0 +1,71 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.root {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-sm;
+  font-family: $font-family-sans;
+  font-weight: 600;
+  line-height: 1.2;
+  border: 1px solid transparent;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.size-sm {
+  font-size: 0.8125rem;
+  padding: $spacing-xs $spacing-sm;
+}
+
+.size-md {
+  font-size: 0.9375rem;
+  padding: $spacing-sm $spacing-md;
+}
+
+.size-lg {
+  font-size: 1rem;
+  padding: $spacing-md $spacing-lg;
+}
+
+.variant-primary {
+  background: $color-accent;
+  color: #fff;
+
+  &:hover:not(:disabled) {
+    background: $color-accent-hover;
+  }
+}
+
+.variant-secondary {
+  background: $color-surface-elevated;
+  color: $color-ink;
+  border-color: $color-border;
+
+  &:hover:not(:disabled) {
+    border-color: $color-ink-muted;
+  }
+}
+
+.variant-ghost {
+  background: transparent;
+  color: $color-ink;
+
+  &:hover:not(:disabled) {
+    background: rgba(24, 24, 27, 0.06);
+  }
+}
