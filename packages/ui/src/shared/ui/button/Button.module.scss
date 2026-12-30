@@ -2,13 +2,8 @@
 @use "../../styles/mixins" as *;
 
 .root {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: $spacing-sm;
-  font-family: $font-family-sans;
-  font-weight: 600;
-  line-height: 1.2;
+  @include flex-inline-center($spacing-sm);
+  @include type-control;
   border: 1px solid transparent;
   border-radius: $radius-sm;
   cursor: pointer;
@@ -28,17 +23,17 @@
 }
 
 .size-sm {
-  font-size: 0.8125rem;
+  @include type-control-size(sm);
   padding: $spacing-xs $spacing-sm;
 }
 
 .size-md {
-  font-size: 0.9375rem;
+  @include type-control-size(md);
   padding: $spacing-sm $spacing-md;
 }
 
 .size-lg {
-  font-size: 1rem;
+  @include type-control-size(lg);
   padding: $spacing-md $spacing-lg;
 }
 
