@@ -6,10 +6,12 @@
     "build": "turbo build",
     "typecheck": "turbo typecheck",
     "lint": "turbo lint",
+    "test": "turbo test",
+    "steiger": "turbo steiger",
     "lint:js": "oxlint apps packages/ui -c packages/oxlint-config/frontend.json",
-    "format": "oxfmt --config packages/oxfmt-config/.oxfmtrc.json --write apps packages",
-    "format:check": "turbo format:check",
-    "check": "turbo typecheck lint format:check build",
+    "format": "oxfmt --config packages/oxfmt-config/.oxfmtrc.json --write .",
+    "format:check": "oxfmt --config packages/oxfmt-config/.oxfmtrc.json --check .",
+    "check": "pnpm format:check && turbo typecheck lint test steiger build",
     "commitlint": "commitlint",
     "prepare": "lefthook install",
     "dev:reader": "turbo dev --filter=@manga/reader",
@@ -27,7 +29,14 @@
     "turbo": "^2.5.4"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12.0"
   },
-  "packageManager": "pnpm@9.15.9"
+  "packageManager": "pnpm@9.15.9",
+  "pnpm": {
+    "peerDependencyRules": {
+      "allowedVersions": {
+        "vitest": "5"
+      }
+    }
+  }
 }

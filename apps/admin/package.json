@@ -8,6 +8,7 @@
     "build": "vite build",
     "typecheck": "tsc -b",
     "lint": "oxlint .",
+    "steiger": "steiger ./src",
     "format": "oxfmt --config node_modules/@manga/oxfmt-config/.oxfmtrc.json --write .",
     "format:check": "oxfmt --config node_modules/@manga/oxfmt-config/.oxfmtrc.json --check .",
     "preview": "vite preview"
@@ -28,6 +29,7 @@
     "oxfmt": "catalog:",
     "oxlint": "catalog:",
     "sass": "catalog:",
+    "steiger": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:"
   }
